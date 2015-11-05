@@ -6,7 +6,7 @@ How to calculate biquad filter parameters for the shelving pre-filter and high-p
 
 ### Shelving filter
 
-The cutoff frequency of the shelving pre-filter is 1500 Hz. The biquad parameters can be calculated using the following formula (from http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt):
+The cutoff frequency of the shelving pre-filter is 1500 Hz. The biquad parameters can be calculated using the following formula from http://www.musicdsp.org/files/Audio-EQ-Cookbook.txt:
 
     f0 = 1500;
     w0 = 2*pi*f0/fs;
