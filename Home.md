@@ -10,10 +10,10 @@ The cutoff frequency of the shelving pre-filter is 1500 Hz. The biquad coefficie
 
     f0 = 1500;
     w0 = 2*pi*f0/fs;
-    Q = 0.5 
-    gain = 4 
-    A = 10^(4/40)
-    S = 1 
+    Q = 0.5;
+    gain = 4;
+    A = 10^(4/40);
+    S = 1;
     alpha = sin(w0)/2 * sqrt((A + 1/A)*(1/S -1) + 2); 
     b0 =    A*( (A+1) + (A-1)*cos(w0) + 2*sqrt(A)*alpha );
     b1 = -2*A*( (A-1) + (A+1)*cos(w0)                   );  
